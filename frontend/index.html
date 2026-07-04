@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Any File → Table</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Any File → Clean Table</h1>
+    <p class="subtitle">Upload a screenshot, PDF, or text file. Get a CSV or Excel file back.</p>
+
+    <div id="dropzone" class="dropzone">
+      <p id="dropzone-text">Drag & drop a file here, or click to browse</p>
+      <input type="file" id="file-input" accept="image/*,.pdf,.txt,.csv" hidden />
+    </div>
+
+    <div class="format-toggle">
+      <label><input type="radio" name="format" value="csv" checked /> CSV</label>
+      <label><input type="radio" name="format" value="xlsx" /> Excel (.xlsx)</label>
+    </div>
+
+    <button id="extract-btn" disabled>Extract Table</button>
+
+    <div id="status" class="status"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
